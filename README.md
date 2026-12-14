@@ -1,6 +1,6 @@
 # On Problem 19(A) of Sárközy’s list
 
-**Yuchen Ding and Honghu Liu** · [Read the paper (PDF)](Ding-Liu-Sarkozy19.pdf)
+**Yuchen Ding and Honghu Liu** · [Read the paper (PDF)](Ding-Liu-Sarkozy19.pdf) · [ResearchGate](https://www.researchgate.net/publication/419271785_On_Problem_19A_of_Sarkozy's_list)
 
 For $A\subseteq\mathbb N$, let $s(A,n)$ count the ordered pairs $(a,b)\in A^2$ with $ab=n$. Suppose that $A$ has positive lower asymptotic density. In [Problem 19(A) of his 2001 list](https://doi.org/10.1023/A:1015236305093), Sárközy asked whether the sets of $n$ for which $s(A,n+1)>s(A,n)$ and $s(A,n+1)<s(A,n)$ must both have positive lower asymptotic density.
 
